@@ -1,7 +1,7 @@
 # Construction Spending prediction — target 2026-12-01 (T-3)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-11-28T00:15:11.322019+00:00
+**Published:** 2026-11-28T22:37:28.865582+00:00
 
 ## Final pick
 
