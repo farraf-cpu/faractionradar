@@ -1,7 +1,7 @@
 # ISM Manufacturing PMI prediction — target 2026-12-01 (T-2)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-11-29T20:09:14.168622+00:00
+**Published:** 2026-11-29T21:50:42.810419+00:00
 
 ## Final pick
 
