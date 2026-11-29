@@ -1279,3 +1279,4 @@
 {"publishedAt":"2026-11-29T21:57:48.014999+00:00","eventSlug":"adp-2026-12-02","daysOut":3,"modelVersion":"v1-simple-blend","ourCall":"+75K","ci68":[51,100],"grandMedian":null,"reportPath":"reports/2026-12/adp-t-3.md"}
 {"publishedAt":"2026-11-29T22:16:15.381532+00:00","eventSlug":"chgpmi-2026-11-30","daysOut":1,"modelVersion":"v1-simple-blend","ourCall":"54.6","ci68":[52.4,56.8],"grandMedian":null,"reportPath":"reports/2026-11/chgpmi-t-1.md"}
 {"publishedAt":"2026-11-29T22:51:28.558370+00:00","eventSlug":"factory-2026-12-03","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"+0.6%","ci68":[0.35,0.88],"grandMedian":null,"reportPath":"reports/2026-12/factory-t-4.md"}
+{"publishedAt":"2026-11-29T22:54:16.510773+00:00","eventSlug":"construction-2026-12-01","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"+0.5%","ci68":[0.21,0.7],"grandMedian":null,"reportPath":"reports/2026-12/construction-t-2.md"}
