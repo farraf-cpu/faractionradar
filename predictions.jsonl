@@ -1275,3 +1275,4 @@
 {"publishedAt":"2026-11-29T19:36:28.618067+00:00","eventSlug":"ismsvc-2026-12-03","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"54.6","ci68":[53.5,55.7],"grandMedian":null,"reportPath":"reports/2026-12/ism-svc-t-4.md"}
 {"publishedAt":"2026-11-29T20:09:14.168587+00:00","eventSlug":"ismmfg-2026-12-01","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"55.3","ci68":[54.3,56.3],"grandMedian":null,"reportPath":"reports/2026-12/ismmfg-t-2.md"}
 {"publishedAt":"2026-11-29T21:50:42.810381+00:00","eventSlug":"ismmfg-2026-12-01","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"55.3","ci68":[54.3,56.3],"grandMedian":null,"reportPath":"reports/2026-12/ismmfg-t-2.md"}
+{"publishedAt":"2026-11-29T21:54:14.795477+00:00","eventSlug":"ismsvc-2026-12-03","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"54.6","ci68":[53.5,55.7],"grandMedian":null,"reportPath":"reports/2026-12/ism-svc-t-4.md"}
