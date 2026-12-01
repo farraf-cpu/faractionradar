@@ -1292,3 +1292,4 @@
 {"publishedAt":"2026-12-01T04:52:05.738481+00:00","eventSlug":"ismsvc-2026-12-03","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"54.6","ci68":[53.5,55.7],"grandMedian":null,"reportPath":"reports/2026-12/ism-svc-t-2.md"}
 {"publishedAt":"2026-12-01T04:52:57.718266+00:00","eventSlug":"claims-2026-12-03","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"192K","ci68":[184,201],"grandMedian":null,"reportPath":"reports/2026-12/claims-t-2.md"}
 {"publishedAt":"2026-12-01T05:14:14.310092+00:00","eventSlug":"adp-2026-12-02","daysOut":1,"modelVersion":"v1-simple-blend","ourCall":"+75K","ci68":[51,100],"grandMedian":null,"reportPath":"reports/2026-12/adp-t-1.md"}
+{"publishedAt":"2026-12-01T05:37:13.152318+00:00","eventSlug":"jolts-2026-12-08","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"7.35M","ci68":[7.1,7.6],"grandMedian":null,"reportPath":"reports/2026-12/jolts-t-7.md"}
