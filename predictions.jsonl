@@ -1295,3 +1295,4 @@
 {"publishedAt":"2026-12-01T05:37:13.152318+00:00","eventSlug":"jolts-2026-12-08","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"7.35M","ci68":[7.1,7.6],"grandMedian":null,"reportPath":"reports/2026-12/jolts-t-7.md"}
 {"publishedAt":"2026-12-01T05:44:24.949565+00:00","eventSlug":"trade-2026-12-04","daysOut":3,"modelVersion":"v1-simple-blend","ourCall":"-$101.2B","ci68":[-105.2,-97.2],"grandMedian":null,"reportPath":"reports/2026-12/trade-t-3.md"}
 {"publishedAt":"2026-12-01T05:57:40.478429+00:00","eventSlug":"cclaims-2026-12-03","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"1.72M","ci68":[1.69,1.75],"grandMedian":null,"reportPath":"reports/2026-12/cclaims-t-2.md"}
+{"publishedAt":"2026-12-01T07:14:41.914342+00:00","eventSlug":"factory-2026-12-03","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"+0.6%","ci68":[0.35,0.88],"grandMedian":null,"reportPath":"reports/2026-12/factory-t-2.md"}
