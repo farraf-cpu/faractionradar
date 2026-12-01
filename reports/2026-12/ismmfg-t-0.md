@@ -1,15 +1,15 @@
 # ISM Manufacturing PMI prediction — target 2026-12-01 (T-0)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-01T01:28:23.371269+00:00
+**Published:** 2026-12-01T04:47:02.220283+00:00
 
 ## Final pick
 
-**55.3** (diffusion index; 50 = expansion threshold)
+**55.1** (diffusion index; 50 = expansion threshold)
 
 - Regime: solid expansion
-- 68% CI: [54.3, 56.3] · sigma source: prior (inverse-MAE)
-- 95% CI: [53.3, 57.3]
+- 68% CI: [54.1, 56.2] · sigma source: prior (inverse-MAE)
+- 95% CI: [53.1, 57.2]
 - Lean vs consensus: in line with consensus
 - Sub-models used: consensus, anchor
 
@@ -17,7 +17,7 @@
 
 | Sub-model | Value | Historical MAE |
 |-----------|-------|----------------|
-| consensus | 55.2 | 1.0 pts |
+| consensus | 55.0 | 1.0 pts |
 | anchor | 55.5 | 2.5 pts |
 
 ## Method
