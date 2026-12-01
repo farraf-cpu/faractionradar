@@ -1285,3 +1285,4 @@
 {"publishedAt":"2026-11-30T23:25:32.416808+00:00","eventSlug":"nfp-2026-12-04","daysOut":4,"modelVersion":"v1.1-bayesian-blend-ladder-dist","ourCall":"+97K","ci68":[66,128],"grandMedian":"+116K","reportPath":"reports/2026-12/nfp-t-4.md","modalOutcome":"75-125K","outcomeSource":"kalshi-ladder"}
 {"publishedAt":"2026-11-30T23:37:40.721438+00:00","eventSlug":"adp-2026-12-02","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"+75K","ci68":[51,100],"grandMedian":null,"reportPath":"reports/2026-12/adp-t-2.md"}
 {"publishedAt":"2026-12-01T00:27:36.023748+00:00","eventSlug":"ismsvc-2026-12-03","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"54.6","ci68":[53.5,55.7],"grandMedian":null,"reportPath":"reports/2026-12/ism-svc-t-2.md"}
+{"publishedAt":"2026-12-01T01:28:23.371230+00:00","eventSlug":"ismmfg-2026-12-01","daysOut":0,"modelVersion":"v1-simple-blend","ourCall":"55.3","ci68":[54.3,56.3],"grandMedian":null,"reportPath":"reports/2026-12/ismmfg-t-0.md"}
