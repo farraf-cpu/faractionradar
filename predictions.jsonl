@@ -1299,3 +1299,4 @@
 {"publishedAt":"2026-12-01T08:40:32.922281+00:00","eventSlug":"rba-2026-12-08","daysOut":7,"modelVersion":"v2-outcome-distribution","ourCall":"4.60%","ci68":[4.45,4.75],"grandMedian":null,"reportPath":"reports/2026-12/rba-t-7.md","modalOutcome":"hold"}
 {"publishedAt":"2026-12-01T08:43:16.843816+00:00","eventSlug":"augdp-2026-12-03","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"+0.5%","ci68":[0.23,0.83],"grandMedian":null,"reportPath":"reports/2026-12/augdp-t-2.md"}
 {"publishedAt":"2026-12-01T11:02:12.348119+00:00","eventSlug":"augdp-2026-12-03","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"+0.5%","ci68":[0.23,0.83],"grandMedian":null,"reportPath":"reports/2026-12/augdp-t-2.md"}
+{"publishedAt":"2026-12-01T18:00:54.017855+00:00","eventSlug":"rba-2026-12-08","daysOut":7,"modelVersion":"v2-outcome-distribution","ourCall":"4.60%","ci68":[4.45,4.75],"grandMedian":null,"reportPath":"reports/2026-12/rba-t-7.md","modalOutcome":"hold"}
