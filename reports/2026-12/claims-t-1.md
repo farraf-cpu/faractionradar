@@ -1,7 +1,7 @@
 # Initial Jobless Claims prediction — target 2026-12-03 (T-1)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-02T08:11:07.303296+00:00
+**Published:** 2026-12-02T12:35:58.949962+00:00
 
 ## Final pick
 
