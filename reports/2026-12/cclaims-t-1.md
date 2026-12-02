@@ -1,7 +1,7 @@
 # Continuing Claims prediction — target 2026-12-03 (T-1)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-02T08:11:02.007400+00:00
+**Published:** 2026-12-02T13:11:24.340891+00:00
 
 ## Final pick
 
