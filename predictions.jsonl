@@ -1310,3 +1310,4 @@
 {"publishedAt":"2026-12-02T12:35:18.741322+00:00","eventSlug":"ismsvc-2026-12-03","daysOut":1,"modelVersion":"v1-simple-blend","ourCall":"54.6","ci68":[53.5,55.7],"grandMedian":null,"reportPath":"reports/2026-12/ism-svc-t-1.md"}
 {"publishedAt":"2026-12-02T12:35:58.949919+00:00","eventSlug":"claims-2026-12-03","daysOut":1,"modelVersion":"v1-simple-blend","ourCall":"194K","ci68":[185,202],"grandMedian":null,"reportPath":"reports/2026-12/claims-t-1.md"}
 {"publishedAt":"2026-12-02T12:44:17.500411+00:00","eventSlug":"adp-2026-12-02","daysOut":0,"modelVersion":"v1-simple-blend","ourCall":"+75K","ci68":[51,100],"grandMedian":null,"reportPath":"reports/2026-12/adp-t-0.md"}
+{"publishedAt":"2026-12-02T13:04:48.399328+00:00","eventSlug":"trade-2026-12-04","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"-$101.2B","ci68":[-105.2,-97.2],"grandMedian":null,"reportPath":"reports/2026-12/trade-t-2.md"}
