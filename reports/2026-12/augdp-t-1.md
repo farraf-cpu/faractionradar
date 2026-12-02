@@ -1,7 +1,7 @@
 # AU GDP prediction - target 2026-12-03 (T-1)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-02T15:17:59.649320+00:00
+**Published:** 2026-12-02T17:40:51.833708+00:00
 
 ## Final pick
 
