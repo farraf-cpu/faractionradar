@@ -1,7 +1,7 @@
 # NFP prediction — target 2026-12-04 (T-2)
 
 **Model version:** `v1.1-bayesian-blend-ladder-dist`
-**Published:** 2026-12-02T08:00:16.774972+00:00
+**Published:** 2026-12-02T12:20:41.810127+00:00
 
 ## Final pick
 
