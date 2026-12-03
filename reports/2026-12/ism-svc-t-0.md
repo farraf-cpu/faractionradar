@@ -1,7 +1,7 @@
 # ISM Services PMI prediction — target 2026-12-03 (T-0)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-03T13:56:06.413000+00:00
+**Published:** 2026-12-03T16:45:39.710331+00:00
 
 ## Final pick
 
