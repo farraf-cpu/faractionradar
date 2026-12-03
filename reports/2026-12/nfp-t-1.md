@@ -1,14 +1,14 @@
 # NFP prediction — target 2026-12-04 (T-1)
 
 **Model version:** `v1.1-bayesian-blend-ladder-dist`
-**Published:** 2026-12-03T12:38:27.223109+00:00
+**Published:** 2026-12-03T16:24:26.974504+00:00
 
 ## Final pick
 
-**+104K jobs**
+**+103K jobs**
 
-- 68% CI: [+73, +135] K · sigma source: prior (blended RMSE)
-- 95% CI: [+42, +165] K
+- 68% CI: [+72, +134] K · sigma source: prior (blended RMSE)
+- 95% CI: [+41, +165] K
 - Lean vs consensus: SLIGHTLY ABOVE consensus
 
 ## Market outcome distribution (source: `kalshi-ladder`)
@@ -28,9 +28,9 @@
 |-----------|-------|----------------|
 | Bloomberg consensus       |     +92 K | ~55 K |
 | Prediction markets (avg)  |    +100 K | ~40 K |
-| ML ensemble (revised)     |     +15 K | — |
-| First-print ensemble      |    +172 K | — |
-| Bridge models median      |    +122 K | — |
+| ML ensemble (revised)     |     +20 K | — |
+| First-print ensemble      |    +168 K | — |
+| Bridge models median      |    +123 K | — |
 | Sector decomposition (11) |    +121 K | — |
-| Grand median (all models) |    +119 K | — |
-| **Blended (Bayesian)**    | **   +104 K** | — |
+| Grand median (all models) |    +118 K | — |
+| **Blended (Bayesian)**    | **   +103 K** | — |
