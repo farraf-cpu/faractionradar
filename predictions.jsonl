@@ -1334,3 +1334,4 @@
 {"publishedAt":"2026-12-03T18:44:04.185912+00:00","eventSlug":"credit-2026-12-07","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"+$17.9B","ci68":[9.9,25.9],"grandMedian":null,"reportPath":"reports/2026-12/credit-t-4.md"}
 {"publishedAt":"2026-12-03T18:49:44.251977+00:00","eventSlug":"budget-2026-12-10","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"-$284.4B","ci68":[-324.4,-244.4],"grandMedian":null,"reportPath":"reports/2026-12/budget-t-7.md"}
 {"publishedAt":"2026-12-03T18:54:15.736703+00:00","eventSlug":"corecpi-2026-12-10","daysOut":7,"modelVersion":"v1.2-simple-blend","ourCall":"+0.2%","ci68":[0.07,0.37],"grandMedian":null,"reportPath":"reports/2026-12/corecpi-t-7.md"}
+{"publishedAt":"2026-12-03T19:31:40.625854+00:00","eventSlug":"brcpi-2026-12-10","daysOut":7,"modelVersion":"v1.1-sidra","ourCall":"+4.5%","ci68":[4.28,4.68],"grandMedian":null,"reportPath":"reports/2026-12/brcpi-t-7.md"}
