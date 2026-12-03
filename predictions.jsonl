@@ -1332,3 +1332,4 @@
 {"publishedAt":"2026-12-03T16:45:39.710286+00:00","eventSlug":"ismsvc-2026-12-03","daysOut":0,"modelVersion":"v1-simple-blend","ourCall":"54.6","ci68":[53.5,55.7],"grandMedian":null,"reportPath":"reports/2026-12/ism-svc-t-0.md"}
 {"publishedAt":"2026-12-03T17:14:15.970160+00:00","eventSlug":"trade-2026-12-04","daysOut":1,"modelVersion":"v1-simple-blend","ourCall":"-$101.2B","ci68":[-105.2,-97.2],"grandMedian":null,"reportPath":"reports/2026-12/trade-t-1.md"}
 {"publishedAt":"2026-12-03T18:44:04.185912+00:00","eventSlug":"credit-2026-12-07","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"+$17.9B","ci68":[9.9,25.9],"grandMedian":null,"reportPath":"reports/2026-12/credit-t-4.md"}
+{"publishedAt":"2026-12-03T18:49:44.251977+00:00","eventSlug":"budget-2026-12-10","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"-$284.4B","ci68":[-324.4,-244.4],"grandMedian":null,"reportPath":"reports/2026-12/budget-t-7.md"}
