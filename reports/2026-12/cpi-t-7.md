@@ -1,7 +1,7 @@
 # CPI prediction — target 2026-12-10 (T-7)
 
 **Model version:** `v1.3-kalshi-ladder-dist`
-**Published:** 2026-12-03T12:47:55.535732+00:00
+**Published:** 2026-12-03T16:18:35.441779+00:00
 
 ## Final pick
 
