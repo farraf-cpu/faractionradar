@@ -1,7 +1,7 @@
 # UMich Consumer Sentiment prediction — target 2026-12-11 (T-7)
 
 **Model version:** `v1.1-simple-blend`
-**Published:** 2026-12-04T20:17:11.045655+00:00
+**Published:** 2026-12-04T22:37:18.030110+00:00
 
 ## Final pick
 
