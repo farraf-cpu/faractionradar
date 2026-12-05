@@ -1,0 +1,49 @@
+# BCB Policy Rate prediction - target 2026-12-09 (T-4)
+
+**Model version:** `v2.1-wide-buckets`
+**Published:** 2026-12-05T01:14:30.915085+00:00
+
+## Final pick
+
+**20.47%** BCB Policy Rate
+
+- 68% CI: [20.17%, 20.77%] · sigma source: prior (inverse-MAE)
+- 95% CI: [19.87%, 21.07%]
+- Lean vs anchor: hold expected
+- Sub-models used: anchor
+
+
+## Outcome distribution (source: `unknown`)
+
+| Outcome | Probability |
+|---------|-------------|
+| +50bp hike | 0.6% |
+| +25bp hike | 19.6% |
+| hold | 59.5% **(modal)** |
+| -25bp cut | 19.6% |
+| -50bp cut | 0.6% |
+| -75bp or deeper | 0.0% |
+
+
+## Sub-model breakdown
+
+| Sub-model | Value | Historical MAE |
+|-----------|-------|----------------|
+| consensus | - | 0.05pp |
+| anchor | 20.47% | 0.30pp |
+
+## Method
+
+`v2-outcome-distribution`: inverse-MAE blend of FF consensus + FRED
+INTDSRBRM193N current-rate anchor. Point + sigma discretized over
+25bp buckets via normal CDF for outcome probabilities.
+
+## Positioning
+
+First Phase 15 (BRL expansion) rate-decision predictor. BCB meets
+~~12x/year (monthly Copom meeting). 25bp buckets match
+FOMC/ECB/BOE/BOJ/RBA for UI consistency.
+
+## Change log
+
+- **v2-outcome-distribution (2026-12-05)** - first ship. Phase 15 BRL expansion opens.
