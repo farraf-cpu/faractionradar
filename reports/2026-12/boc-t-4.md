@@ -1,7 +1,7 @@
 # BOC Overnight Rate prediction - target 2026-12-09 (T-4)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-05T01:08:59.547771+00:00
+**Published:** 2026-12-05T09:32:20.983735+00:00
 
 ## Final pick
 
