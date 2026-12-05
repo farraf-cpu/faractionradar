@@ -1,7 +1,7 @@
 # RBA Cash Rate prediction - target 2026-12-08 (T-3)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-05T01:12:42.627313+00:00
+**Published:** 2026-12-05T09:42:34.402469+00:00
 
 ## Final pick
 
