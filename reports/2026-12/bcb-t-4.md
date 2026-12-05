@@ -1,7 +1,7 @@
 # BCB Policy Rate prediction - target 2026-12-09 (T-4)
 
 **Model version:** `v2.1-wide-buckets`
-**Published:** 2026-12-05T01:14:30.915085+00:00
+**Published:** 2026-12-05T09:22:28.243856+00:00
 
 ## Final pick
 
