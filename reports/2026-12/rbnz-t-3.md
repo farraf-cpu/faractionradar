@@ -1,7 +1,7 @@
 # RBNZ Official Cash Rate prediction - target 2026-12-09 (T-3)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-06T00:28:08.676504+00:00
+**Published:** 2026-12-06T09:14:06.169792+00:00
 
 ## Final pick
 
@@ -23,21 +23,6 @@
 | -25bp cut | 23.3% |
 | -50bp cut | 8.7% |
 | -75bp or deeper | 1.9% |
-
-
-
-## Empirical accuracy (live)
-
-| Metric | Value |
-|--------|-------|
-| Prior MAE claim | 0.30 pp |
-| Resolved predictions | 0 (first resolution pending) |
-| Empirical MAE | — |
-| Hit rate (ourCall closest) | — |
-
-Empirical MAE + hit-rate auto-populate as predictions resolve. Once
-count >= 5 the CI sigma will switch from the prior to the
-empirical value.
 
 
 ## Sub-model breakdown
