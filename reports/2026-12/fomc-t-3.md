@@ -1,7 +1,7 @@
 # FOMC prediction — target 2026-12-09 (T-3)
 
 **Model version:** `v2.1-kalshi-ladder`
-**Published:** 2026-12-06T21:44:20.733080+00:00
+**Published:** 2026-12-06T22:36:29.548575+00:00
 
 ## Final pick
 
