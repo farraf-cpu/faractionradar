@@ -1,50 +1,35 @@
 # RBA Cash Rate prediction - target 2026-12-08 (T-2)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-06T00:25:58.877663+00:00
+**Published:** 2026-12-06T09:23:53.792113+00:00
 
 ## Final pick
 
-**4.60%** RBA Cash Rate
+**4.79%** RBA Cash Rate
 
-- 68% CI: [4.45%, 4.75%] · sigma source: prior (inverse-MAE)
-- 95% CI: [4.30%, 4.90%]
-- Lean vs anchor: hold expected
-- Sub-models used: anchor
+- 68% CI: [4.73%, 4.84%] · sigma source: prior (inverse-MAE)
+- 95% CI: [4.68%, 4.89%]
+- Lean vs anchor: +19bp move vs current rate
+- Sub-models used: consensus, anchor
 
 
 ## Outcome distribution (source: `unknown`)
 
 | Outcome | Probability |
 |---------|-------------|
-| +50bp hike | 0.6% |
-| +25bp hike | 19.6% |
-| hold | 59.5% **(modal)** |
-| -25bp cut | 19.6% |
-| -50bp cut | 0.6% |
+| +50bp hike | 0.0% |
+| +25bp hike | 88.1% **(modal)** |
+| hold | 11.9% |
+| -25bp cut | 0.0% |
+| -50bp cut | 0.0% |
 | -75bp or deeper | 0.0% |
-
-
-
-## Empirical accuracy (live)
-
-| Metric | Value |
-|--------|-------|
-| Prior MAE claim | 0.15 pp |
-| Resolved predictions | 0 (first resolution pending) |
-| Empirical MAE | — |
-| Hit rate (ourCall closest) | — |
-
-Empirical MAE + hit-rate auto-populate as predictions resolve. Once
-count >= 5 the CI sigma will switch from the prior to the
-empirical value.
 
 
 ## Sub-model breakdown
 
 | Sub-model | Value | Historical MAE |
 |-----------|-------|----------------|
-| consensus | - | 0.05pp |
+| consensus | 4.85% | 0.05pp |
 | anchor | 4.60% | 0.15pp |
 
 ## Method
