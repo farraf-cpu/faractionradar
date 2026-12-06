@@ -1,7 +1,7 @@
 # CBRT Policy Rate prediction - target 2026-12-10 (T-4)
 
 **Model version:** `v2.1-wide-buckets`
-**Published:** 2026-12-06T00:23:06.871710+00:00
+**Published:** 2026-12-06T09:05:33.691406+00:00
 
 ## Final pick
 
