@@ -1,7 +1,7 @@
 # BR CPI (IPCA) prediction - target 2026-12-10 (T-3)
 
 **Model version:** `v1.1-sidra`
-**Published:** 2026-12-07T00:14:57.393633+00:00
+**Published:** 2026-12-07T03:40:22.605928+00:00
 
 ## Final pick
 
