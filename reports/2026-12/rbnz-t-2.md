@@ -1,7 +1,7 @@
 # RBNZ Official Cash Rate prediction - target 2026-12-09 (T-2)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-07T00:33:20.969920+00:00
+**Published:** 2026-12-07T10:17:40.586587+00:00
 
 ## Final pick
 
