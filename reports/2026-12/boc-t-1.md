@@ -1,7 +1,7 @@
 # BOC Overnight Rate prediction - target 2026-12-09 (T-1)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-08T06:10:52.680695+00:00
+**Published:** 2026-12-08T12:06:57.564279+00:00
 
 ## Final pick
 
@@ -23,21 +23,6 @@
 | -25bp cut | 19.6% |
 | -50bp cut | 0.6% |
 | -75bp or deeper | 0.0% |
-
-
-
-## Empirical accuracy (live)
-
-| Metric | Value |
-|--------|-------|
-| Prior MAE claim | 0.15 pp |
-| Resolved predictions | 0 (first resolution pending) |
-| Empirical MAE | — |
-| Hit rate (ourCall closest) | — |
-
-Empirical MAE + hit-rate auto-populate as predictions resolve. Once
-count >= 5 the CI sigma will switch from the prior to the
-empirical value.
 
 
 ## Sub-model breakdown
