@@ -1415,3 +1415,4 @@
 {"publishedAt":"2026-12-08T04:29:11.916112+00:00","eventSlug":"umich-2026-12-11","daysOut":3,"modelVersion":"v1.1-simple-blend","ourCall":"49.6","ci68":[47.6,51.7],"grandMedian":null,"reportPath":"reports/2026-12/umich-t-3.md"}
 {"publishedAt":"2026-12-08T04:32:22.773127+00:00","eventSlug":"cclaims-2026-12-10","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"1.73M","ci68":[1.7,1.76],"grandMedian":null,"reportPath":"reports/2026-12/cclaims-t-2.md"}
 {"publishedAt":"2026-12-08T04:37:47.745685+00:00","eventSlug":"empire-2026-12-15","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"+13.6","ci68":[8.6,18.6],"grandMedian":null,"reportPath":"reports/2026-12/empire-t-7.md"}
+{"publishedAt":"2026-12-08T04:46:52.960430+00:00","eventSlug":"fomc-2026-12-09","daysOut":1,"modelVersion":"v2.1-kalshi-ladder","ourCall":"4.00%","ci68":[3.94,4.06],"grandMedian":null,"reportPath":"reports/2026-12/fomc-t-1.md","modalOutcome":"hold","outcomeSource":"kalshi-ladder"}
