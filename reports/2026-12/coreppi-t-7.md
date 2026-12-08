@@ -1,7 +1,7 @@
 # Core PPI prediction — target 2026-12-15 (T-7)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-08T05:44:17.986956+00:00
+**Published:** 2026-12-08T22:01:22.361620+00:00
 
 ## Final pick
 
@@ -12,6 +12,17 @@
 - 95% CI: [+0.04%, +0.64%]
 - Lean vs consensus: no consensus
 - Sub-models used: trend
+
+
+## Empirical accuracy (live, from resolved predictions)
+
+| Metric | Value |
+|--------|-------|
+| Prior MAE claim | 0.15 pp |
+| Resolved predictions | 3 |
+| Empirical MAE | 0.167 pp |
+| Hit rate (ourCall closest) | 0% (0/3) |
+
 
 ## Sub-model breakdown
 
