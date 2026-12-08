@@ -1440,3 +1440,4 @@
 {"publishedAt":"2026-12-08T15:21:29.650606+00:00","eventSlug":"ukgdp-2026-12-11","daysOut":3,"modelVersion":"v1-simple-blend","ourCall":"+0.1%","ci68":[-0.05,0.25],"grandMedian":null,"reportPath":"reports/2026-12/ukgdp-t-3.md"}
 {"publishedAt":"2026-12-08T22:00:33.646710+00:00","eventSlug":"corecpi-2026-12-10","daysOut":2,"modelVersion":"v1.2-simple-blend","ourCall":"+0.2%","ci68":[0.13,0.28],"grandMedian":null,"reportPath":"reports/2026-12/corecpi-t-2.md"}
 {"publishedAt":"2026-12-08T22:00:41.788462+00:00","eventSlug":"ppi-2026-12-15","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"+0.4%","ci68":[0.28,0.49],"grandMedian":null,"reportPath":"reports/2026-12/ppi-t-7.md"}
+{"publishedAt":"2026-12-08T22:01:21.082612+00:00","eventSlug":"claims-2026-12-10","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"193K","ci68":[185,201],"grandMedian":null,"reportPath":"reports/2026-12/claims-t-2.md"}
