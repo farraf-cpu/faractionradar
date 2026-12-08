@@ -1,15 +1,15 @@
-# Continuing Claims prediction — target 2026-12-03 (T-2)
+# Continuing Claims prediction — target 2026-12-10 (T-2)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-01T05:57:40.478471+00:00
+**Published:** 2026-12-08T04:32:22.773166+00:00
 
 ## Final pick
 
-**1.72M** continuing unemployment claims (SA)
+**1.73M** continuing unemployment claims (SA)
 
 - Regime: typical persistence
-- 68% CI: [1.69M, 1.75M] · sigma source: prior (inverse-MAE)
-- 95% CI: [1.66M, 1.78M]
+- 68% CI: [1.70M, 1.76M] · sigma source: prior (inverse-MAE)
+- 95% CI: [1.67M, 1.79M]
 - Lean vs consensus: no consensus
 - Sub-models used: trend
 
@@ -18,7 +18,7 @@
 | Sub-model | Value | Historical MAE |
 |-----------|-------|----------------|
 | consensus | — | 20K |
-| trend | 1.72M | 30K |
+| trend | 1.73M | 30K |
 
 ## Method
 
