@@ -1,7 +1,7 @@
 # SNB Policy Rate prediction - target 2026-12-10 (T-1)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-09T03:52:38.081131+00:00
+**Published:** 2026-12-09T13:09:04.756860+00:00
 
 ## Final pick
 
