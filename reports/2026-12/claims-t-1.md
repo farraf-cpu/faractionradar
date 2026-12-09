@@ -1,15 +1,15 @@
-# Initial Jobless Claims prediction — target 2026-12-03 (T-1)
+# Initial Jobless Claims prediction — target 2026-12-10 (T-1)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-02T12:35:58.949962+00:00
+**Published:** 2026-12-09T00:54:41.613515+00:00
 
 ## Final pick
 
-**194K** claims (initial, seasonally adjusted)
+**193K** claims (initial, seasonally adjusted)
 
 - Regime: very tight labor market
-- 68% CI: [185K, 202K] · sigma source: prior (inverse-MAE)
-- 95% CI: [177K, 210K]
+- 68% CI: [185K, 201K] · sigma source: prior (inverse-MAE)
+- 95% CI: [176K, 209K]
 - Lean vs consensus: in line with consensus
 - Sub-models used: consensus, trend
 
@@ -18,7 +18,7 @@
 | Sub-model | Value | Historical MAE |
 |-----------|-------|----------------|
 | consensus | 192K | 10K |
-| trend | 196K | 14K |
+| trend | 194K | 14K |
 
 ## Method
 
