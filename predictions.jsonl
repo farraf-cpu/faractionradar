@@ -1469,3 +1469,4 @@
 {"publishedAt":"2026-12-09T03:55:04.238609+00:00","eventSlug":"cacpi-2026-12-16","daysOut":7,"modelVersion":"v1.1-statcan","ourCall":"+2.5%","ci68":[2.3,2.7],"grandMedian":null,"reportPath":"reports/2026-12/cacpi-t-7.md"}
 {"publishedAt":"2026-12-09T06:28:12.893748+00:00","eventSlug":"cacpi-2026-12-16","daysOut":7,"modelVersion":"v1.1-statcan","ourCall":"+2.5%","ci68":[2.3,2.7],"grandMedian":null,"reportPath":"reports/2026-12/cacpi-t-7.md"}
 {"publishedAt":"2026-12-09T06:53:29.434207+00:00","eventSlug":"brcpi-2026-12-10","daysOut":1,"modelVersion":"v1.1-sidra","ourCall":"+4.5%","ci68":[4.28,4.68],"grandMedian":null,"reportPath":"reports/2026-12/brcpi-t-1.md"}
+{"publishedAt":"2026-12-09T13:02:40.771743+00:00","eventSlug":"bcb-2026-12-09","daysOut":0,"modelVersion":"v2.1-wide-buckets","ourCall":"20.47%","ci68":[20.17,20.77],"grandMedian":null,"reportPath":"reports/2026-12/bcb-t-0.md","modalOutcome":"hold"}
