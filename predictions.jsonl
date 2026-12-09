@@ -1467,3 +1467,4 @@
 {"publishedAt":"2026-12-09T03:54:02.576185+00:00","eventSlug":"rbnz-2026-12-09","daysOut":0,"modelVersion":"v2-outcome-distribution","ourCall":"3.25%","ci68":[2.95,3.55],"grandMedian":null,"reportPath":"reports/2026-12/rbnz-t-0.md","modalOutcome":"hold"}
 {"publishedAt":"2026-12-09T03:54:34.451186+00:00","eventSlug":"cbi-2026-12-16","daysOut":7,"modelVersion":"v2-outcome-distribution","ourCall":"7.89%","ci68":[7.74,8.04],"grandMedian":null,"reportPath":"reports/2026-12/cbi-t-7.md","modalOutcome":"hold"}
 {"publishedAt":"2026-12-09T03:55:04.238609+00:00","eventSlug":"cacpi-2026-12-16","daysOut":7,"modelVersion":"v1.1-statcan","ourCall":"+2.5%","ci68":[2.3,2.7],"grandMedian":null,"reportPath":"reports/2026-12/cacpi-t-7.md"}
+{"publishedAt":"2026-12-09T06:28:12.893748+00:00","eventSlug":"cacpi-2026-12-16","daysOut":7,"modelVersion":"v1.1-statcan","ourCall":"+2.5%","ci68":[2.3,2.7],"grandMedian":null,"reportPath":"reports/2026-12/cacpi-t-7.md"}
