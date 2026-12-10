@@ -1,7 +1,7 @@
 # Core CPI prediction — target 2026-12-10 (T-0)
 
 **Model version:** `v1.2-simple-blend`
-**Published:** 2026-12-10T01:01:28.069247+00:00
+**Published:** 2026-12-10T06:58:13.188797+00:00
 
 ## Final pick
 
