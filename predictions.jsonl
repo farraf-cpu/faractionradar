@@ -1478,3 +1478,4 @@
 {"publishedAt":"2026-12-09T13:20:22.612355+00:00","eventSlug":"cbi-2026-12-16","daysOut":7,"modelVersion":"v2-outcome-distribution","ourCall":"7.89%","ci68":[7.74,8.04],"grandMedian":null,"reportPath":"reports/2026-12/cbi-t-7.md","modalOutcome":"hold"}
 {"publishedAt":"2026-12-09T17:47:37.267023+00:00","eventSlug":"ukgdp-2026-12-11","daysOut":2,"modelVersion":"v1-simple-blend","ourCall":"+0.1%","ci68":[-0.05,0.25],"grandMedian":null,"reportPath":"reports/2026-12/ukgdp-t-2.md"}
 {"publishedAt":"2026-12-10T01:00:27.691698+00:00","eventSlug":"coreretail-2026-12-17","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"+0.7%","ci68":[0.51,0.81],"grandMedian":null,"reportPath":"reports/2026-12/coreretail-t-7.md"}
+{"publishedAt":"2026-12-10T01:01:28.069217+00:00","eventSlug":"corecpi-2026-12-10","daysOut":0,"modelVersion":"v1.2-simple-blend","ourCall":"+0.2%","ci68":[0.13,0.28],"grandMedian":null,"reportPath":"reports/2026-12/corecpi-t-0.md"}
