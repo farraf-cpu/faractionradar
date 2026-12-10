@@ -1,7 +1,7 @@
 # CNB Policy Rate prediction - target 2026-12-17 (T-7)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-10T07:46:32.584378+00:00
+**Published:** 2026-12-10T15:44:50.744885+00:00
 
 ## Final pick
 
