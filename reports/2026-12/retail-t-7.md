@@ -1,7 +1,7 @@
 # Retail Sales prediction — target 2026-12-17 (T-7)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-10T01:02:43.965323+00:00
+**Published:** 2026-12-10T05:07:18.592059+00:00
 
 ## Final pick
 
