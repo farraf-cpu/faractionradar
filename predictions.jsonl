@@ -1489,3 +1489,4 @@
 {"publishedAt":"2026-12-10T05:14:44.736680+00:00","eventSlug":"housing-2026-12-17","daysOut":7,"modelVersion":"v1.1-simple-blend","ourCall":"1.31M","ci68":[1.26,1.35],"grandMedian":null,"reportPath":"reports/2026-12/housing-t-7.md"}
 {"publishedAt":"2026-12-10T05:49:30.853431+00:00","eventSlug":"umich-2026-12-11","daysOut":1,"modelVersion":"v1.1-simple-blend","ourCall":"49.6","ci68":[47.6,51.7],"grandMedian":null,"reportPath":"reports/2026-12/umich-t-1.md"}
 {"publishedAt":"2026-12-10T06:14:44.121997+00:00","eventSlug":"permits-2026-12-17","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"1.37M","ci68":[1.31,1.43],"grandMedian":null,"reportPath":"reports/2026-12/permits-t-7.md"}
+{"publishedAt":"2026-12-10T06:50:06.544804+00:00","eventSlug":"imprices-2026-12-17","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"+0.9%","ci68":[0.48,1.28],"grandMedian":null,"reportPath":"reports/2026-12/imprices-t-7.md"}
