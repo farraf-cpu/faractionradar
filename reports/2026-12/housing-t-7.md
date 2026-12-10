@@ -1,7 +1,7 @@
 # Housing Starts prediction — target 2026-12-17 (T-7)
 
 **Model version:** `v1.1-simple-blend`
-**Published:** 2026-12-10T01:01:45.760177+00:00
+**Published:** 2026-12-10T05:14:44.736723+00:00
 
 ## Final pick
 
