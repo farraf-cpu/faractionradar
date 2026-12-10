@@ -1,7 +1,7 @@
 # ECB Rate prediction - target 2026-12-17 (T-7)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-10T01:31:10.712640+00:00
+**Published:** 2026-12-10T07:08:58.310675+00:00
 
 ## Final pick
 
