@@ -1513,3 +1513,4 @@
 {"publishedAt":"2026-12-10T15:51:39.327925+00:00","eventSlug":"norges-2026-12-17","daysOut":7,"modelVersion":"v2-outcome-distribution","ourCall":"4.50%","ci68":[4.35,4.65],"grandMedian":null,"reportPath":"reports/2026-12/norges-t-7.md","modalOutcome":"hold"}
 {"publishedAt":"2026-12-10T19:27:11.566971+00:00","eventSlug":"ukgdp-2026-12-11","daysOut":1,"modelVersion":"v1-simple-blend","ourCall":"+0.1%","ci68":[-0.05,0.25],"grandMedian":null,"reportPath":"reports/2026-12/ukgdp-t-1.md"}
 {"publishedAt":"2026-12-10T19:57:54.373574+00:00","eventSlug":"ukcpi-2026-12-17","daysOut":7,"modelVersion":"v1-simple-blend","ourCall":"+3.7%","ci68":[3.47,3.87],"grandMedian":null,"reportPath":"reports/2026-12/ukcpi-t-7.md"}
+{"publishedAt":"2026-12-11T03:42:18.395832+00:00","eventSlug":"ppi-2026-12-15","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"+0.4%","ci68":[0.28,0.49],"grandMedian":null,"reportPath":"reports/2026-12/ppi-t-4.md"}
