@@ -1,7 +1,7 @@
 # BANXICO Policy Rate prediction - target 2026-12-18 (T-7)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-11T09:22:27.814890+00:00
+**Published:** 2026-12-11T16:50:58.095636+00:00
 
 ## Final pick
 
@@ -23,21 +23,6 @@
 | -25bp cut | 9.6% |
 | -50bp cut | 8.8% |
 | -75bp or deeper | 26.6% |
-
-
-
-## Empirical accuracy (live)
-
-| Metric | Value |
-|--------|-------|
-| Prior MAE claim | 1.00 pp |
-| Resolved predictions | 0 (first resolution pending) |
-| Empirical MAE | — |
-| Hit rate (ourCall closest) | — |
-
-Empirical MAE + hit-rate auto-populate as predictions resolve. Once
-count >= 5 the CI sigma will switch from the prior to the
-empirical value.
 
 
 ## Sub-model breakdown
