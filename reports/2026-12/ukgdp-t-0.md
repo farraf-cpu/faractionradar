@@ -1,7 +1,7 @@
 # UK Monthly GDP prediction - target 2026-12-11 (T-0)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-11T09:11:15.225974+00:00
+**Published:** 2026-12-11T20:39:38.358715+00:00
 
 ## Final pick
 
