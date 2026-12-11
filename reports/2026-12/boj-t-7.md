@@ -1,7 +1,7 @@
 # BOJ Policy Rate prediction - target 2026-12-18 (T-7)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-11T09:11:18.832873+00:00
+**Published:** 2026-12-11T18:36:19.614134+00:00
 
 ## Final pick
 
