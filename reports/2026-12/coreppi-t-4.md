@@ -1,7 +1,7 @@
 # Core PPI prediction — target 2026-12-15 (T-4)
 
 **Model version:** `v1-simple-blend`
-**Published:** 2026-12-11T03:44:18.584714+00:00
+**Published:** 2026-12-11T08:38:15.595097+00:00
 
 ## Final pick
 
