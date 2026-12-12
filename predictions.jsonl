@@ -1536,3 +1536,4 @@
 {"publishedAt":"2026-12-12T07:50:06.068803+00:00","eventSlug":"indpro-2026-12-16","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"+0.0%","ci68":[-0.39,0.41],"grandMedian":null,"reportPath":"reports/2026-12/indpro-t-4.md"}
 {"publishedAt":"2026-12-12T07:50:57.769707+00:00","eventSlug":"empire-2026-12-15","daysOut":3,"modelVersion":"v1-simple-blend","ourCall":"+13.6","ci68":[8.6,18.6],"grandMedian":null,"reportPath":"reports/2026-12/empire-t-3.md"}
 {"publishedAt":"2026-12-12T08:17:06.113398+00:00","eventSlug":"caputil-2026-12-16","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"76.9%","ci68":[76.53,77.33],"grandMedian":null,"reportPath":"reports/2026-12/caputil-t-4.md"}
+{"publishedAt":"2026-12-12T08:31:31.788609+00:00","eventSlug":"businv-2026-12-16","daysOut":4,"modelVersion":"v1-simple-blend","ourCall":"+0.6%","ci68":[0.33,0.83],"grandMedian":null,"reportPath":"reports/2026-12/businv-t-4.md"}
