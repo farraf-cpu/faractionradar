@@ -1,7 +1,7 @@
 # MNB Policy Rate prediction - target 2026-12-15 (T-3)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-12T09:52:43.122512+00:00
+**Published:** 2026-12-12T15:49:15.937998+00:00
 
 ## Final pick
 
