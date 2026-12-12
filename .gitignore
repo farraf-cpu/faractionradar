@@ -12,3 +12,4 @@ requirements.txt
 
 # inputs and working files are never published
 data/
+pipelines/

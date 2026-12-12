@@ -1,0 +1,34 @@
+name: Fetch feed B
+on:
+  schedule:
+  - cron: 17 */6 * * *
+  workflow_dispatch: {}
+concurrency:
+  group: fetch-feed-b
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+    - name: Load code
+      env:
+        MODELS_DEPLOY_KEY: ${{ secrets.MODELS_DEPLOY_KEY }}
+      run: |
+        umask 077; printf '%s\n' "$MODELS_DEPLOY_KEY" | tr -d '\r' > "$RUNNER_TEMP/mk"
+        GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/mk -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new" git clone -q --depth 1 git@github.com:farraf-cpu/faractionradar-models.git .models
+        rm -f "$RUNNER_TEMP/mk" && rm -rf .models/.git .models/.github && cp -rn .models/. . && rm -rf .models
+    - uses: actions/setup-python@v5
+      with:
+        python-version-file: .python-version
+        cache: pip
+    - name: Run
+      env:
+        RUN_SECRETS: ${{ toJSON(secrets) }}
+        RUN_INPUTS: ${{ toJSON(github.event.inputs) }}
+      run: |
+        python run_call.py fetch-feed-b > "$RUNNER_TEMP/run.log" 2>&1 || { echo "run failed"; exit 1; }
