@@ -1,7 +1,7 @@
 # BCCH Policy Rate prediction - target 2026-12-15 (T-3)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-12T09:49:19.135551+00:00
+**Published:** 2026-12-12T15:58:55.077622+00:00
 
 ## Final pick
 
