@@ -1,19 +1,15 @@
 # RBA Cash Rate prediction - target 2026-12-08 (T-0)
 
-**Model version:** `v2-outcome-distribution`
 **Published:** 2026-12-08T12:18:39.808579+00:00
 
-## Final pick
+## Our call
 
 **4.79%** RBA Cash Rate
-
-- 68% CI: [4.73%, 4.84%] · sigma source: prior (inverse-MAE)
+- 68% CI: [4.73%, 4.84%]
 - 95% CI: [4.68%, 4.89%]
-- Lean vs anchor: +19bp move vs current rate
-- Sub-models used: consensus, anchor
+- Lean: +19bp move vs current rate
 
-
-## Outcome distribution (source: `unknown`)
+## Outcome probabilities
 
 | Outcome | Probability |
 |---------|-------------|
@@ -23,27 +19,3 @@
 | -25bp cut | 0.0% |
 | -50bp cut | 0.0% |
 | -75bp or deeper | 0.0% |
-
-
-## Sub-model breakdown
-
-| Sub-model | Value | Historical MAE |
-|-----------|-------|----------------|
-| consensus | 4.85% | 0.05pp |
-| anchor | 4.60% | 0.15pp |
-
-## Method
-
-`v2-outcome-distribution`: inverse-MAE blend of FF consensus + FRED
-IRSTCI01AUM156N current-rate anchor. Point + sigma discretized over
-25bp buckets via normal CDF for outcome probabilities.
-
-## Positioning
-
-First Phase 5 (AUD expansion) rate-decision predictor. RBA MPC meets
-~11x/year (2024 reform reduced from monthly except January). 25bp
-buckets match FOMC/ECB/BOE/BOJ for UI consistency.
-
-## Change log
-
-- **v2-outcome-distribution (2026-12-08)** - first ship. Phase 5 AUD expansion opens.

@@ -1,44 +1,10 @@
-# Continuing Claims prediction — target 2026-11-26 (T-1)
+# Continuing Claims prediction - target 2026-11-26 (T-1)
 
-**Model version:** `v1-simple-blend`
 **Published:** 2026-11-25T23:43:18.423429+00:00
 
-## Final pick
+## Our call
 
 **1724.75M** continuing unemployment claims (SA)
-
-- Regime: elevated persistence
-- 68% CI: [1724.72M, 1724.78M] · sigma source: prior (inverse-MAE)
+- 68% CI: [1724.72M, 1724.78M]
 - 95% CI: [1724.69M, 1724.81M]
-- Lean vs consensus: no consensus
-- Sub-models used: trend
-
-## Sub-model breakdown
-
-| Sub-model | Value | Historical MAE |
-|-----------|-------|----------------|
-| consensus | — | 20K |
-| trend | 1724.75M | 30K |
-
-## Method
-
-`v1-simple-blend`: inverse-MAE-weighted mean of consensus (~20K) + FRED
-CCSA 4-week trend (~30K). Weekly cadence like Initial Claims.
-
-## Relationship to Initial Claims
-
-Continuing = pool of people still on benefits after initial filing.
-Rising Continuing alongside flat Initial usually means hiring has slowed
-(people can't find new jobs after being laid off). Directional cross-check
-for the labor-market interpretation of Initial Claims.
-
-## Phase 2 targets
-
-- **Initial Claims spread** — Continuing / Initial ratio; ratio rising =
-  hiring softening
-- **Insured Unemployment Rate** — Continuing / Covered Employment; direct
-  labor-slack metric
-
-## Change log
-
-- **v1-simple-blend (2026-09-03)** — first ship. 20th event covered.
+- Lean: no consensus
