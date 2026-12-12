@@ -1,7 +1,7 @@
 # BI Policy Rate prediction - target 2026-12-16 (T-4)
 
 **Model version:** `v2-outcome-distribution`
-**Published:** 2026-12-12T09:50:39.863319+00:00
+**Published:** 2026-12-12T15:45:09.241414+00:00
 
 ## Final pick
 
