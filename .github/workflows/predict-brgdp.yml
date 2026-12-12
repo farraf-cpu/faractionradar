@@ -36,7 +36,7 @@ jobs:
         cache: pip
     - name: Run
       env:
-        RUN_SECRETS: ${{ toJSON(secrets) }}
+        RUN_SECRETS: '{"CALENDAR_AUTH_KEY": ${{ toJSON(secrets.CALENDAR_AUTH_KEY) }}, "UPLOAD_AUTH_KEY": ${{ toJSON(secrets.UPLOAD_AUTH_KEY) }}}'
         RUN_INPUTS: ${{ toJSON(github.event.inputs) }}
       run: |
         python run_call.py predict-brgdp > "$RUNNER_TEMP/run.log" 2>&1 || { echo "run failed"; exit 1; }
