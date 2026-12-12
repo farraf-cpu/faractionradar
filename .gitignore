@@ -9,3 +9,6 @@ learnings/
 docs/
 requirements.txt
 .models/
+
+# inputs and working files are never published
+data/
