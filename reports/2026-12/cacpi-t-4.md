@@ -1,7 +1,7 @@
 # CA CPI prediction - target 2026-12-16 (T-4)
 
 **Model version:** `v1.1-statcan`
-**Published:** 2026-12-12T09:54:41.033230+00:00
+**Published:** 2026-12-12T11:43:59.369627+00:00
 
 ## Final pick
 
