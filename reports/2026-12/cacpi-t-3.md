@@ -1,6 +1,6 @@
 # CA CPI prediction - target 2026-12-16 (T-3)
 
-**Published:** 2026-12-13T07:42:51.911326+00:00
+**Published:** 2026-12-13T09:26:42.708276+00:00
 
 ## Our call
 
