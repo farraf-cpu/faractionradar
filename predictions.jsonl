@@ -1549,3 +1549,4 @@
 {"publishedAt":"2026-12-12T15:55:39.062158+00:00","eventSlug":"cbi-2026-12-16","daysOut":4,"modelVersion":"v2-outcome-distribution","ourCall":"7.89%","ci68":[7.74,8.04],"grandMedian":null,"reportPath":"reports/2026-12/cbi-t-4.md","modalOutcome":"hold"}
 {"publishedAt":"2026-12-12T15:58:55.077558+00:00","eventSlug":"bcch-2026-12-15","daysOut":3,"modelVersion":"v2-outcome-distribution","ourCall":"4.50%","ci68":[4.35,4.65],"grandMedian":null,"reportPath":"reports/2026-12/bcch-t-3.md","modalOutcome":"hold"}
 {"publishedAt":"2026-12-13T00:48:25.377205+00:00","eventSlug":"boe-2026-12-17","releaseDate":"2026-12-17","ourCall":"3.99%","lean":"hold expected","ci68":[3.74,4.24],"ci95":[3.49,4.49],"modalOutcome":"hold"}
+{"publishedAt":"2026-12-13T02:07:09.115192+00:00","eventSlug":"coreretail-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.7%","lean":"no consensus","ci68":[0.51,0.81],"ci95":[0.36,0.96]}
