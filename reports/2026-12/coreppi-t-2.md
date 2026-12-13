@@ -1,6 +1,6 @@
 # Core PPI prediction - target 2026-12-15 (T-2)
 
-**Published:** 2026-12-13T02:11:25.941739+00:00
+**Published:** 2026-12-13T06:56:44.678537+00:00
 
 ## Our call
 
