@@ -1563,3 +1563,4 @@
 {"publishedAt":"2026-12-13T06:23:05.672047+00:00","eventSlug":"permits-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.37M","lean":"no consensus","ci68":[1.31,1.43],"ci95":[1.25,1.49]}
 {"publishedAt":"2026-12-13T06:30:19.406214+00:00","eventSlug":"caputil-2026-12-16","releaseDate":"2026-12-16","ourCall":"76.9%","lean":"no consensus","ci68":[76.53,77.33],"ci95":[76.13,77.73]}
 {"publishedAt":"2026-12-13T06:40:50.895931+00:00","eventSlug":"businv-2026-12-16","releaseDate":"2026-12-16","ourCall":"+0.6%","lean":"no consensus","ci68":[0.33,0.83],"ci95":[0.08,1.08]}
+{"publishedAt":"2026-12-13T06:50:49.178206+00:00","eventSlug":"imprices-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.9%","lean":"no consensus","ci68":[0.48,1.28],"ci95":[0.08,1.68]}
