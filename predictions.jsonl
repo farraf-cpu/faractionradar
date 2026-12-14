@@ -1597,3 +1597,4 @@
 {"publishedAt":"2026-12-14T02:28:55.403541+00:00","eventSlug":"ecb-2026-12-17","releaseDate":"2026-12-17","ourCall":"2.83%","lean":"+33bp move vs current rate","ci68":[2.77,2.89],"ci95":[2.72,2.95],"modalOutcome":"hike25"}
 {"publishedAt":"2026-12-14T04:58:17.627848+00:00","eventSlug":"ppi-2026-12-15","releaseDate":"2026-12-15","ourCall":"+0.1%","lean":"above consensus by 0.33pp","ci68":[0.06,0.21],"ci95":[-0.02,0.28]}
 {"publishedAt":"2026-12-14T05:09:05.685320+00:00","eventSlug":"retail-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.5%","lean":"no consensus","ci68":[0.12,0.92],"ci95":[-0.28,1.32]}
+{"publishedAt":"2026-12-14T05:17:52.728305+00:00","eventSlug":"housing-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.29M","lean":"above consensus by 27K","ci68":[1.26,1.32],"ci95":[1.23,1.35]}
