@@ -1,6 +1,6 @@
 # BI Policy Rate prediction - target 2026-12-16 (T-2)
 
-**Published:** 2026-12-14T08:06:10.782035+00:00
+**Published:** 2026-12-14T15:56:55.821558+00:00
 
 ## Our call
 
