@@ -1,6 +1,6 @@
 # CBI Policy Rate prediction - target 2026-12-16 (T-2)
 
-**Published:** 2026-12-14T08:11:06.182875+00:00
+**Published:** 2026-12-14T16:07:03.300056+00:00
 
 ## Our call
 
