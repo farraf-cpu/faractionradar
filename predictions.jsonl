@@ -1643,3 +1643,4 @@
 {"publishedAt":"2026-12-15T07:52:32.741331+00:00","eventSlug":"claims-2026-12-17","releaseDate":"2026-12-17","ourCall":"194K","lean":"in line with consensus","ci68":[185,202],"ci95":[177,210]}
 {"publishedAt":"2026-12-15T07:52:32.966452+00:00","eventSlug":"coreppi-2026-12-15","releaseDate":"2026-12-15","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.17,0.32],"ci95":[0.1,0.4]}
 {"publishedAt":"2026-12-15T07:52:34.901720+00:00","eventSlug":"retail-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.5%","lean":"no consensus","ci68":[0.12,0.92],"ci95":[-0.28,1.32]}
+{"publishedAt":"2026-12-15T07:53:29.707322+00:00","eventSlug":"corepce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.12,0.2],"ci95":[0.08,0.24]}
