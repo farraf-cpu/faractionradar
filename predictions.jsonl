@@ -1660,3 +1660,4 @@
 {"publishedAt":"2026-12-15T12:36:44.047250+00:00","eventSlug":"permits-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.33M","lean":"above consensus by 22K annualized","ci68":[1.3,1.37],"ci95":[1.26,1.4]}
 {"publishedAt":"2026-12-15T12:37:27.476120+00:00","eventSlug":"spending-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.6%","lean":"no consensus","ci68":[0.42,0.82],"ci95":[0.22,1.02]}
 {"publishedAt":"2026-12-15T12:48:06.891188+00:00","eventSlug":"income-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.4%","lean":"no consensus","ci68":[0.25,0.65],"ci95":[0.05,0.85]}
+{"publishedAt":"2026-12-15T12:48:29.499492+00:00","eventSlug":"caputil-2026-12-16","releaseDate":"2026-12-16","ourCall":"76.8%","lean":"in line with consensus","ci68":[76.59,76.97],"ci95":[76.4,77.15]}
