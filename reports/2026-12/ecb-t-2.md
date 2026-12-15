@@ -1,6 +1,6 @@
 # ECB Rate prediction - target 2026-12-17 (T-2)
 
-**Published:** 2026-12-15T08:40:01.530567+00:00
+**Published:** 2026-12-15T13:29:34.432256+00:00
 
 ## Our call
 
