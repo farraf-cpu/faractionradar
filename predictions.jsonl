@@ -1664,3 +1664,4 @@
 {"publishedAt":"2026-12-15T13:06:07.066212+00:00","eventSlug":"businv-2026-12-16","releaseDate":"2026-12-16","ourCall":"+0.7%","lean":"in line with consensus","ci68":[0.52,0.79],"ci95":[0.39,0.92]}
 {"publishedAt":"2026-12-15T13:17:27.042494+00:00","eventSlug":"imprices-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.0%","lean":"above consensus by 0.43pp","ci68":[-0.16,0.22],"ci95":[-0.35,0.4]}
 {"publishedAt":"2026-12-15T13:22:30.154537+00:00","eventSlug":"coreppi-2026-12-15","releaseDate":"2026-12-15","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.17,0.32],"ci95":[0.1,0.4]}
+{"publishedAt":"2026-12-15T13:25:22.021518+00:00","eventSlug":"coreretail-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.7%","lean":"no consensus","ci68":[0.51,0.81],"ci95":[0.36,0.96]}
