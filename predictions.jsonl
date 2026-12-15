@@ -1656,3 +1656,4 @@
 {"publishedAt":"2026-12-15T11:59:02.448804+00:00","eventSlug":"existing-2026-12-22","releaseDate":"2026-12-22","ourCall":"3.73M","lean":"no consensus","ci68":[3.65,3.81],"ci95":[3.57,3.89]}
 {"publishedAt":"2026-12-15T12:06:55.721679+00:00","eventSlug":"cclaims-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.71M","lean":"no consensus","ci68":[1.68,1.74],"ci95":[1.65,1.77]}
 {"publishedAt":"2026-12-15T12:10:53.355578+00:00","eventSlug":"indpro-2026-12-16","releaseDate":"2026-12-16","ourCall":"+0.1%","lean":"in line with consensus","ci68":[-0.18,0.3],"ci95":[-0.42,0.55]}
+{"publishedAt":"2026-12-15T12:13:28.622687+00:00","eventSlug":"philly-2026-12-17","releaseDate":"2026-12-17","ourCall":"+9.9","lean":"below consensus by 2.4 pts","ci68":[6.5,13.3],"ci95":[3.1,16.7]}
