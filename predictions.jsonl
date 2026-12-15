@@ -1663,3 +1663,4 @@
 {"publishedAt":"2026-12-15T12:48:29.499492+00:00","eventSlug":"caputil-2026-12-16","releaseDate":"2026-12-16","ourCall":"76.8%","lean":"in line with consensus","ci68":[76.59,76.97],"ci95":[76.4,77.15]}
 {"publishedAt":"2026-12-15T13:06:07.066212+00:00","eventSlug":"businv-2026-12-16","releaseDate":"2026-12-16","ourCall":"+0.7%","lean":"in line with consensus","ci68":[0.52,0.79],"ci95":[0.39,0.92]}
 {"publishedAt":"2026-12-15T13:17:27.042494+00:00","eventSlug":"imprices-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.0%","lean":"above consensus by 0.43pp","ci68":[-0.16,0.22],"ci95":[-0.35,0.4]}
+{"publishedAt":"2026-12-15T13:22:30.154537+00:00","eventSlug":"coreppi-2026-12-15","releaseDate":"2026-12-15","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.17,0.32],"ci95":[0.1,0.4]}
