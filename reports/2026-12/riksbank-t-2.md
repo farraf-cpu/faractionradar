@@ -1,6 +1,6 @@
 # RIKSBANK Policy Rate prediction - target 2026-12-17 (T-2)
 
-**Published:** 2026-12-15T14:15:21.700962+00:00
+**Published:** 2026-12-15T20:36:01.981219+00:00
 
 ## Our call
 
