@@ -1640,3 +1640,4 @@
 {"publishedAt":"2026-12-15T07:51:09.474188+00:00","eventSlug":"ppi-2026-12-15","releaseDate":"2026-12-15","ourCall":"+0.1%","lean":"above consensus by 0.33pp","ci68":[0.06,0.21],"ci95":[-0.02,0.28]}
 {"publishedAt":"2026-12-15T07:51:17.281865+00:00","eventSlug":"housing-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.29M","lean":"above consensus by 27K","ci68":[1.26,1.32],"ci95":[1.23,1.35]}
 {"publishedAt":"2026-12-15T07:52:18.795069+00:00","eventSlug":"cclaims-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.71M","lean":"no consensus","ci68":[1.68,1.74],"ci95":[1.65,1.77]}
+{"publishedAt":"2026-12-15T07:52:32.741331+00:00","eventSlug":"claims-2026-12-17","releaseDate":"2026-12-17","ourCall":"194K","lean":"in line with consensus","ci68":[185,202],"ci95":[177,210]}
