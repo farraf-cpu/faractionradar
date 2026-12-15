@@ -1673,3 +1673,4 @@
 {"publishedAt":"2026-12-15T13:52:11.672648+00:00","eventSlug":"boj-2026-12-18","releaseDate":"2026-12-18","ourCall":"1.23%","lean":"hold expected","ci68":[1.08,1.38],"ci95":[0.93,1.53],"modalOutcome":"hold"}
 {"publishedAt":"2026-12-15T14:13:29.558339+00:00","eventSlug":"bcch-2026-12-15","releaseDate":"2026-12-15","ourCall":"4.50%","lean":"hold expected","ci68":[4.35,4.65],"ci95":[4.2,4.8],"modalOutcome":"hold"}
 {"publishedAt":"2026-12-15T14:15:21.700922+00:00","eventSlug":"riksbank-2026-12-17","releaseDate":"2026-12-17","ourCall":"2.03%","lean":"hold expected","ci68":[1.73,2.33],"ci95":[1.43,2.63],"modalOutcome":"hold"}
+{"publishedAt":"2026-12-15T14:15:23.536490+00:00","eventSlug":"cnb-2026-12-17","releaseDate":"2026-12-17","ourCall":"3.75%","lean":"hold expected","ci68":[3.6,3.9],"ci95":[3.45,4.05],"modalOutcome":"hold"}
