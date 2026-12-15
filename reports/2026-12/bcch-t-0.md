@@ -1,6 +1,6 @@
 # BCCH Policy Rate prediction - target 2026-12-15 (T-0)
 
-**Published:** 2026-12-15T14:13:29.558370+00:00
+**Published:** 2026-12-15T20:47:49.503749+00:00
 
 ## Our call
 
