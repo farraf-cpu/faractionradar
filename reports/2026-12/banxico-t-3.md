@@ -1,6 +1,6 @@
 # BANXICO Policy Rate prediction - target 2026-12-18 (T-3)
 
-**Published:** 2026-12-15T14:18:30.891348+00:00
+**Published:** 2026-12-15T20:39:39.052818+00:00
 
 ## Our call
 
