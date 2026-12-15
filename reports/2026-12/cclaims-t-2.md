@@ -1,6 +1,6 @@
 # Continuing Claims prediction - target 2026-12-17 (T-2)
 
-**Published:** 2026-12-15T07:52:18.795090+00:00
+**Published:** 2026-12-15T12:06:55.721704+00:00
 
 ## Our call
 
