@@ -1,6 +1,6 @@
 # New Home Sales prediction - target 2026-12-23 (T-7)
 
-**Published:** 2026-12-16T20:58:28.501953+00:00
+**Published:** 2026-12-16T22:39:10.623875+00:00
 
 ## Our call
 
