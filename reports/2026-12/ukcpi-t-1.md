@@ -1,6 +1,6 @@
 # UK CPI prediction - target 2026-12-17 (T-1)
 
-**Published:** 2026-12-16T00:35:59.691376+00:00
+**Published:** 2026-12-16T08:28:27.319295+00:00
 
 ## Our call
 
