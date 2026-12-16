@@ -1,6 +1,6 @@
 # Philly Fed Manufacturing prediction - target 2026-12-17 (T-1)
 
-**Published:** 2026-12-16T07:29:27.936862+00:00
+**Published:** 2026-12-16T22:47:17.680912+00:00
 
 ## Our call
 
