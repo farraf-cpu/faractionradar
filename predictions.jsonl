@@ -1716,3 +1716,4 @@
 {"publishedAt":"2026-12-16T08:28:27.319261+00:00","eventSlug":"ukcpi-2026-12-17","releaseDate":"2026-12-17","ourCall":"+3.7%","lean":"no consensus","ci68":[3.47,3.87],"ci95":[3.27,4.07]}
 {"publishedAt":"2026-12-16T08:29:36.426830+00:00","eventSlug":"boj-2026-12-18","releaseDate":"2026-12-18","ourCall":"1.23%","lean":"hold expected","ci68":[1.08,1.38],"ci95":[0.93,1.53],"modalOutcome":"hold"}
 {"publishedAt":"2026-12-16T08:44:53.840539+00:00","eventSlug":"riksbank-2026-12-17","releaseDate":"2026-12-17","ourCall":"2.15%","lean":"hold expected","ci68":[1.85,2.45],"ci95":[1.55,2.75],"modalOutcome":"hold"}
+{"publishedAt":"2026-12-16T08:44:57.990924+00:00","eventSlug":"bi-2026-12-16","releaseDate":"2026-12-16","ourCall":"5.20%","lean":"hold expected","ci68":[5.05,5.35],"ci95":[4.9,5.5],"modalOutcome":"hold"}
