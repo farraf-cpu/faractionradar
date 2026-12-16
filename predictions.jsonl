@@ -1694,3 +1694,4 @@
 {"publishedAt":"2026-12-15T22:01:49.614895+00:00","eventSlug":"boj-2026-12-18","releaseDate":"2026-12-18","ourCall":"1.23%","lean":"hold expected","ci68":[1.08,1.38],"ci95":[0.93,1.53],"modalOutcome":"hold"}
 {"publishedAt":"2026-12-16T00:35:59.691343+00:00","eventSlug":"ukcpi-2026-12-17","releaseDate":"2026-12-17","ourCall":"+3.7%","lean":"no consensus","ci68":[3.47,3.87],"ci95":[3.27,4.07]}
 {"publishedAt":"2026-12-16T04:02:00.061907+00:00","eventSlug":"boe-2026-12-17","releaseDate":"2026-12-17","ourCall":"3.99%","lean":"hold expected","ci68":[3.74,4.24],"ci95":[3.49,4.49],"modalOutcome":"hold"}
+{"publishedAt":"2026-12-16T04:48:21.010248+00:00","eventSlug":"coreretail-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.7%","lean":"no consensus","ci68":[0.51,0.81],"ci95":[0.36,0.96]}
