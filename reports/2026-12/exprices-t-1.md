@@ -1,6 +1,6 @@
 # Export Prices prediction - target 2026-12-17 (T-1)
 
-**Published:** 2026-12-16T08:08:10.786163+00:00
+**Published:** 2026-12-16T23:30:17.985680+00:00
 
 ## Our call
 
