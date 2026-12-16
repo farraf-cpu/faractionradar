@@ -1704,3 +1704,4 @@
 {"publishedAt":"2026-12-16T07:03:12.904034+00:00","eventSlug":"retail-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.5%","lean":"no consensus","ci68":[0.12,0.92],"ci95":[-0.28,1.32]}
 {"publishedAt":"2026-12-16T07:06:45.705265+00:00","eventSlug":"claims-2026-12-17","releaseDate":"2026-12-17","ourCall":"194K","lean":"in line with consensus","ci68":[185,202],"ci95":[177,210]}
 {"publishedAt":"2026-12-16T07:09:37.795112+00:00","eventSlug":"housing-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.29M","lean":"above consensus by 27K","ci68":[1.26,1.32],"ci95":[1.23,1.35]}
+{"publishedAt":"2026-12-16T07:23:42.653919+00:00","eventSlug":"newhome-2026-12-23","releaseDate":"2026-12-23","ourCall":"665K","lean":"no consensus","ci68":[610,720],"ci95":[555,775]}
