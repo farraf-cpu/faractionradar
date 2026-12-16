@@ -1699,3 +1699,4 @@
 {"publishedAt":"2026-12-16T04:49:57.844419+00:00","eventSlug":"cclaims-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.71M","lean":"no consensus","ci68":[1.68,1.74],"ci95":[1.65,1.77]}
 {"publishedAt":"2026-12-16T04:50:03.480905+00:00","eventSlug":"retail-2026-12-17","releaseDate":"2026-12-17","ourCall":"+0.5%","lean":"no consensus","ci68":[0.12,0.92],"ci95":[-0.28,1.32]}
 {"publishedAt":"2026-12-16T04:50:05.816089+00:00","eventSlug":"claims-2026-12-17","releaseDate":"2026-12-17","ourCall":"194K","lean":"in line with consensus","ci68":[185,202],"ci95":[177,210]}
+{"publishedAt":"2026-12-16T05:02:06.074109+00:00","eventSlug":"ecb-2026-12-17","releaseDate":"2026-12-17","ourCall":"2.83%","lean":"+33bp move vs current rate","ci68":[2.77,2.89],"ci95":[2.72,2.95],"modalOutcome":"hike25"}
