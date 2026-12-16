@@ -1706,3 +1706,4 @@
 {"publishedAt":"2026-12-16T07:09:37.795112+00:00","eventSlug":"housing-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.29M","lean":"above consensus by 27K","ci68":[1.26,1.32],"ci95":[1.23,1.35]}
 {"publishedAt":"2026-12-16T07:23:42.653919+00:00","eventSlug":"newhome-2026-12-23","releaseDate":"2026-12-23","ourCall":"665K","lean":"no consensus","ci68":[610,720],"ci95":[555,775]}
 {"publishedAt":"2026-12-16T07:25:55.446599+00:00","eventSlug":"cclaims-2026-12-17","releaseDate":"2026-12-17","ourCall":"1.71M","lean":"no consensus","ci68":[1.68,1.74],"ci95":[1.65,1.77]}
+{"publishedAt":"2026-12-16T07:29:27.936846+00:00","eventSlug":"philly-2026-12-17","releaseDate":"2026-12-17","ourCall":"+9.9","lean":"below consensus by 2.4 pts","ci68":[6.5,13.3],"ci95":[3.1,16.7]}
