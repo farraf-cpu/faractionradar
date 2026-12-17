@@ -1,6 +1,6 @@
 # CNB Policy Rate prediction - target 2026-12-17 (T-0)
 
-**Published:** 2026-12-17T00:25:19.903641+00:00
+**Published:** 2026-12-17T07:35:14.753821+00:00
 
 ## Our call
 
