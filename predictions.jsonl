@@ -1767,3 +1767,4 @@
 {"publishedAt":"2026-12-17T07:32:51.458587+00:00","eventSlug":"banxico-2026-12-18","releaseDate":"2026-12-18","ourCall":"5.19%","lean":"hold expected","ci68":[4.19,6.19],"ci95":[3.19,7.19],"modalOutcome":"hike50"}
 {"publishedAt":"2026-12-17T07:35:14.753777+00:00","eventSlug":"cnb-2026-12-17","releaseDate":"2026-12-17","ourCall":"3.94%","lean":"hold expected","ci68":[3.79,4.09],"ci95":[3.64,4.24],"modalOutcome":"hold"}
 {"publishedAt":"2026-12-17T07:39:51.508031+00:00","eventSlug":"norges-2026-12-17","releaseDate":"2026-12-17","ourCall":"4.50%","lean":"hold expected","ci68":[4.35,4.65],"ci95":[4.2,4.8],"modalOutcome":"hold"}
+{"publishedAt":"2026-12-17T08:47:03.105173+00:00","eventSlug":"boj-2026-12-18","releaseDate":"2026-12-18","ourCall":"1.23%","lean":"hold expected","ci68":[1.08,1.38],"ci95":[0.93,1.53],"modalOutcome":"hold"}
