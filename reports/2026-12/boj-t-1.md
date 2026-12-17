@@ -1,6 +1,6 @@
 # BOJ Policy Rate prediction - target 2026-12-18 (T-1)
 
-**Published:** 2026-12-17T08:47:03.105215+00:00
+**Published:** 2026-12-17T21:59:43.803847+00:00
 
 ## Our call
 
