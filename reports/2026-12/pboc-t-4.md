@@ -1,6 +1,6 @@
 # PBOC Policy Rate prediction - target 2026-12-21 (T-4)
 
-**Published:** 2026-12-17T00:29:09.298195+00:00
+**Published:** 2026-12-17T07:32:14.629921+00:00
 
 ## Our call
 
