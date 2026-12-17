@@ -1,6 +1,6 @@
 # NORGES Policy Rate prediction - target 2026-12-17 (T-0)
 
-**Published:** 2026-12-17T00:28:50.266375+00:00
+**Published:** 2026-12-17T07:39:51.508054+00:00
 
 ## Our call
 
