@@ -1,6 +1,6 @@
 # BOE Bank Rate prediction - target 2026-12-17 (T-0)
 
-**Published:** 2026-12-17T15:33:15.614076+00:00
+**Published:** 2026-12-17T21:55:27.307623+00:00
 
 ## Our call
 
