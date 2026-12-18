@@ -1,6 +1,6 @@
 # Durable Goods Orders prediction - target 2026-12-22 (T-4)
 
-**Published:** 2026-12-18T16:27:41.543929+00:00
+**Published:** 2026-12-18T19:21:40.722392+00:00
 
 ## Our call
 
