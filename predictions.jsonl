@@ -1791,3 +1791,4 @@
 {"publishedAt":"2026-12-18T06:56:08.572794+00:00","eventSlug":"banxico-2026-12-18","releaseDate":"2026-12-18","ourCall":"5.19%","lean":"hold expected","ci68":[4.19,6.19],"ci95":[3.19,7.19],"modalOutcome":"hike50"}
 {"publishedAt":"2026-12-18T08:41:30.830695+00:00","eventSlug":"boj-2026-12-18","releaseDate":"2026-12-18","ourCall":"1.23%","lean":"hold expected","ci68":[1.08,1.38],"ci95":[0.93,1.53],"modalOutcome":"hold"}
 {"publishedAt":"2026-12-18T16:24:35.058712+00:00","eventSlug":"pce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.13,0.21],"ci95":[0.09,0.25]}
+{"publishedAt":"2026-12-18T16:27:41.543892+00:00","eventSlug":"durable-2026-12-22","releaseDate":"2026-12-22","ourCall":"+1.0%","lean":"no consensus","ci68":[0.55,1.52],"ci95":[0.07,2.01]}
