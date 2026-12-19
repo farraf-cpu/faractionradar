@@ -1,6 +1,6 @@
 # Core PCE prediction - target 2026-12-22 (T-3)
 
-**Published:** 2026-12-19T15:33:56.932274+00:00
+**Published:** 2026-12-19T20:30:19.394704+00:00
 
 ## Our call
 

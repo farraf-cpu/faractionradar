@@ -1815,3 +1815,4 @@
 {"publishedAt":"2026-12-19T19:08:22.160671+00:00","eventSlug":"newhome-2026-12-23","releaseDate":"2026-12-23","ourCall":"665K","lean":"no consensus","ci68":[610,720],"ci95":[555,775]}
 {"publishedAt":"2026-12-19T19:47:16.456081+00:00","eventSlug":"spending-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.6%","lean":"no consensus","ci68":[0.42,0.82],"ci95":[0.22,1.02]}
 {"publishedAt":"2026-12-19T19:53:35.789359+00:00","eventSlug":"income-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.4%","lean":"no consensus","ci68":[0.25,0.65],"ci95":[0.05,0.85]}
+{"publishedAt":"2026-12-19T20:30:19.394677+00:00","eventSlug":"corepce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.12,0.2],"ci95":[0.08,0.24]}
