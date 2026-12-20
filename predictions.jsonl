@@ -1831,3 +1831,4 @@
 {"publishedAt":"2026-12-20T19:16:50.706466+00:00","eventSlug":"existing-2026-12-22","releaseDate":"2026-12-22","ourCall":"3.73M","lean":"no consensus","ci68":[3.65,3.81],"ci95":[3.57,3.89]}
 {"publishedAt":"2026-12-20T19:21:25.130593+00:00","eventSlug":"newhome-2026-12-23","releaseDate":"2026-12-23","ourCall":"659K","lean":"in line with consensus","ci68":[626,692],"ci95":[594,725]}
 {"publishedAt":"2026-12-20T19:50:59.143688+00:00","eventSlug":"richmond-2026-12-22","releaseDate":"2026-12-22","ourCall":"+3.6","lean":"in line with consensus","ci68":[-0.5,7.7],"ci95":[-4.7,11.8]}
+{"publishedAt":"2026-12-20T19:58:54.382905+00:00","eventSlug":"spending-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.6%","lean":"no consensus","ci68":[0.42,0.82],"ci95":[0.22,1.02]}
