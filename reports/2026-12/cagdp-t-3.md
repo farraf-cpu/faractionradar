@@ -1,6 +1,6 @@
 # CA Monthly GDP prediction - target 2026-12-23 (T-3)
 
-**Published:** 2026-12-20T09:58:04.685636+00:00
+**Published:** 2026-12-20T21:27:32.738009+00:00
 
 ## Our call
 
