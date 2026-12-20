@@ -1,6 +1,6 @@
 # Existing Home Sales prediction - target 2026-12-22 (T-2)
 
-**Published:** 2026-12-20T16:33:59.079129+00:00
+**Published:** 2026-12-20T19:16:50.706494+00:00
 
 ## Our call
 
