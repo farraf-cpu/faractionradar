@@ -1835,3 +1835,4 @@
 {"publishedAt":"2026-12-20T20:10:28.034430+00:00","eventSlug":"income-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.4%","lean":"no consensus","ci68":[0.25,0.65],"ci95":[0.05,0.85]}
 {"publishedAt":"2026-12-20T20:43:17.530059+00:00","eventSlug":"corepce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.12,0.2],"ci95":[0.08,0.24]}
 {"publishedAt":"2026-12-20T21:27:32.737980+00:00","eventSlug":"cagdp-2026-12-23","releaseDate":"2026-12-23","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.05,0.35],"ci95":[-0.1,0.5]}
+{"publishedAt":"2026-12-20T21:51:34.054742+00:00","eventSlug":"pboc-2026-12-21","releaseDate":"2026-12-21","ourCall":"2.90%","lean":"hold expected","ci68":[2.6,3.2],"ci95":[2.3,3.5],"modalOutcome":"hold"}
