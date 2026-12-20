@@ -1822,3 +1822,4 @@
 {"publishedAt":"2026-12-20T15:44:39.307186+00:00","eventSlug":"pce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.13,0.21],"ci95":[0.09,0.25]}
 {"publishedAt":"2026-12-20T15:46:33.425840+00:00","eventSlug":"durable-2026-12-22","releaseDate":"2026-12-22","ourCall":"+1.0%","lean":"no consensus","ci68":[0.55,1.52],"ci95":[0.07,2.01]}
 {"publishedAt":"2026-12-20T15:46:33.584108+00:00","eventSlug":"corepce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.12,0.2],"ci95":[0.08,0.24]}
+{"publishedAt":"2026-12-20T16:33:59.079100+00:00","eventSlug":"existing-2026-12-22","releaseDate":"2026-12-22","ourCall":"3.73M","lean":"no consensus","ci68":[3.65,3.81],"ci95":[3.57,3.89]}
