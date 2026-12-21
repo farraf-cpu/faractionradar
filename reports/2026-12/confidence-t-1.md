@@ -1,6 +1,6 @@
 # Consumer Confidence prediction - target 2026-12-22 (T-1)
 
-**Published:** 2026-12-21T20:59:23.683822+00:00
+**Published:** 2026-12-21T22:24:58.520469+00:00
 
 ## Our call
 
