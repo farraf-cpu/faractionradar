@@ -1840,3 +1840,4 @@
 {"publishedAt":"2026-12-21T11:35:56.915286+00:00","eventSlug":"cagdp-2026-12-23","releaseDate":"2026-12-23","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.05,0.35],"ci95":[-0.1,0.5]}
 {"publishedAt":"2026-12-21T19:52:52.430296+00:00","eventSlug":"pce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.13,0.21],"ci95":[0.09,0.25]}
 {"publishedAt":"2026-12-21T19:54:44.170017+00:00","eventSlug":"durable-2026-12-22","releaseDate":"2026-12-22","ourCall":"+1.0%","lean":"no consensus","ci68":[0.55,1.52],"ci95":[0.07,2.01]}
+{"publishedAt":"2026-12-21T19:54:49.329462+00:00","eventSlug":"corepce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.12,0.2],"ci95":[0.08,0.24]}
