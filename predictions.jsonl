@@ -1870,3 +1870,4 @@
 {"publishedAt":"2026-12-22T20:42:26.556991+00:00","eventSlug":"confidence-2026-12-22","releaseDate":"2026-12-22","ourCall":"102.2","lean":"above consensus by 0.6 pts","ci68":[100.3,104.1],"ci95":[98.4,105.9]}
 {"publishedAt":"2026-12-22T20:49:29.323979+00:00","eventSlug":"existing-2026-12-22","releaseDate":"2026-12-22","ourCall":"3.73M","lean":"no consensus","ci68":[3.65,3.81],"ci95":[3.57,3.89]}
 {"publishedAt":"2026-12-22T20:52:36.983611+00:00","eventSlug":"newhome-2026-12-23","releaseDate":"2026-12-23","ourCall":"659K","lean":"in line with consensus","ci68":[626,692],"ci95":[594,725]}
+{"publishedAt":"2026-12-22T20:56:06.069102+00:00","eventSlug":"cclaims-2026-12-24","releaseDate":"2026-12-24","ourCall":"1.68M","lean":"no consensus","ci68":[1.65,1.71],"ci95":[1.62,1.74]}
