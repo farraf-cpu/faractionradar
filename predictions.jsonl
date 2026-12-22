@@ -1873,3 +1873,4 @@
 {"publishedAt":"2026-12-22T20:56:06.069102+00:00","eventSlug":"cclaims-2026-12-24","releaseDate":"2026-12-24","ourCall":"1.68M","lean":"no consensus","ci68":[1.65,1.71],"ci95":[1.62,1.74]}
 {"publishedAt":"2026-12-22T21:38:45.898425+00:00","eventSlug":"caseshiller-2026-12-29","releaseDate":"2026-12-29","ourCall":"+2.5%","lean":"no consensus","ci68":[2.3,2.8],"ci95":[2.05,3.05]}
 {"publishedAt":"2026-12-22T22:25:33.602034+00:00","eventSlug":"corepce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.12,0.2],"ci95":[0.08,0.24]}
+{"publishedAt":"2026-12-22T22:56:12.375953+00:00","eventSlug":"cagdp-2026-12-23","releaseDate":"2026-12-23","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.05,0.35],"ci95":[-0.1,0.5]}
