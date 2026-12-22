@@ -1856,3 +1856,4 @@
 {"publishedAt":"2026-12-21T23:48:15.816021+00:00","eventSlug":"corepce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.12,0.2],"ci95":[0.08,0.24]}
 {"publishedAt":"2026-12-22T00:23:33.718519+00:00","eventSlug":"cagdp-2026-12-23","releaseDate":"2026-12-23","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.05,0.35],"ci95":[-0.1,0.5]}
 {"publishedAt":"2026-12-22T11:06:32.135805+00:00","eventSlug":"cagdp-2026-12-23","releaseDate":"2026-12-23","ourCall":"+0.2%","lean":"in line with consensus","ci68":[0.05,0.35],"ci95":[-0.1,0.5]}
+{"publishedAt":"2026-12-22T17:37:41.519294+00:00","eventSlug":"pce-2026-12-22","releaseDate":"2026-12-22","ourCall":"+0.2%","lean":"no consensus","ci68":[0.13,0.21],"ci95":[0.09,0.25]}
