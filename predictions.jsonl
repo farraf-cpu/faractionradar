@@ -1887,3 +1887,4 @@
 {"publishedAt":"2026-12-24T21:36:14.166044+00:00","eventSlug":"adtrade-2026-12-28","releaseDate":"2026-12-28","ourCall":"-$140.8B","lean":"no consensus","ci68":[-145.8,-135.8],"ci95":[-150.8,-130.8]}
 {"publishedAt":"2026-12-25T21:29:45.054890+00:00","eventSlug":"caseshiller-2026-12-29","releaseDate":"2026-12-29","ourCall":"+2.5%","lean":"no consensus","ci68":[2.3,2.8],"ci95":[2.05,3.05]}
 {"publishedAt":"2026-12-25T21:38:27.666625+00:00","eventSlug":"adtrade-2026-12-28","releaseDate":"2026-12-28","ourCall":"-$140.8B","lean":"no consensus","ci68":[-145.8,-135.8],"ci95":[-150.8,-130.8]}
+{"publishedAt":"2026-12-26T16:36:42.589538+00:00","eventSlug":"adp-2026-12-30","releaseDate":"2026-12-30","ourCall":"+76K","lean":"no consensus","ci68":[36,116],"ci95":[-4,156]}

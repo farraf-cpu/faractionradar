@@ -1,10 +1,10 @@
-# ADP Non-Farm Employment prediction - target 2026-12-02 (T-4)
+# ADP Non-Farm Employment prediction - target 2026-12-30 (T-4)
 
-**Published:** 2026-11-28T21:55:41.146254+00:00
+**Published:** 2026-12-26T16:36:42.589575+00:00
 
 ## Our call
 
-**+69K** private payroll change (SA)
-- 68% CI: [+29K, +109K]
-- 95% CI: [-11K, +149K]
+**+76K** private payroll change (SA)
+- 68% CI: [+36K, +116K]
+- 95% CI: [-4K, +156K]
 - Lean: no consensus
