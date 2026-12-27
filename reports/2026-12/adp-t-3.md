@@ -1,6 +1,6 @@
 # ADP Non-Farm Employment prediction - target 2026-12-30 (T-3)
 
-**Published:** 2026-12-27T17:04:28.356411+00:00
+**Published:** 2026-12-27T19:13:13.312454+00:00
 
 ## Our call
 
