@@ -1,6 +1,6 @@
 # BOI Policy Rate prediction - target 2027-01-05 (T-7)
 
-**Published:** 2026-12-29T02:02:15.920814+00:00
+**Published:** 2026-12-29T08:42:57.430227+00:00
 
 ## Our call
 
