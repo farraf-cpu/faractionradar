@@ -1,6 +1,6 @@
 # Initial Jobless Claims prediction - target 2026-12-31 (T-2)
 
-**Published:** 2026-12-29T18:13:48.109182+00:00
+**Published:** 2026-12-29T21:26:33.374837+00:00
 
 ## Our call
 
