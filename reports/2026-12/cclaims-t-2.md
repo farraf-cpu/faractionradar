@@ -1,10 +1,10 @@
-# Continuing Claims prediction - target 2026-12-24 (T-2)
+# Continuing Claims prediction - target 2026-12-31 (T-2)
 
-**Published:** 2026-12-22T20:56:06.069135+00:00
+**Published:** 2026-12-29T00:15:33.055997+00:00
 
 ## Our call
 
-**1.68M** continuing unemployment claims (SA)
-- 68% CI: [1.65M, 1.71M]
-- 95% CI: [1.62M, 1.74M]
+**1.67M** continuing unemployment claims (SA)
+- 68% CI: [1.64M, 1.70M]
+- 95% CI: [1.61M, 1.73M]
 - Lean: no consensus
