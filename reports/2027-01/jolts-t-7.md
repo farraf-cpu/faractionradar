@@ -1,6 +1,6 @@
 # JOLTS Job Openings prediction - target 2027-01-05 (T-7)
 
-**Published:** 2026-12-29T19:45:17.522497+00:00
+**Published:** 2026-12-29T21:46:00.183060+00:00
 
 ## Our call
 

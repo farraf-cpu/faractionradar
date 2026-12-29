@@ -1908,3 +1908,4 @@
 {"publishedAt":"2026-12-29T19:45:17.522469+00:00","eventSlug":"jolts-2027-01-05","releaseDate":"2027-01-05","ourCall":"7.48M","lean":"no consensus","ci68":[7.23,7.73],"ci95":[6.98,7.98]}
 {"publishedAt":"2026-12-29T21:26:33.374804+00:00","eventSlug":"claims-2026-12-31","releaseDate":"2026-12-31","ourCall":"187K","lean":"in line with consensus","ci68":[178,195],"ci95":[170,203]}
 {"publishedAt":"2026-12-29T21:37:46.860391+00:00","eventSlug":"adp-2026-12-30","releaseDate":"2026-12-30","ourCall":"+76K","lean":"no consensus","ci68":[36,116],"ci95":[-4,156]}
+{"publishedAt":"2026-12-29T21:46:00.183030+00:00","eventSlug":"jolts-2027-01-05","releaseDate":"2027-01-05","ourCall":"7.48M","lean":"no consensus","ci68":[7.23,7.73],"ci95":[6.98,7.98]}
