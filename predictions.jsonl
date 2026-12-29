@@ -1900,3 +1900,4 @@
 {"publishedAt":"2026-12-28T23:58:59.741122+00:00","eventSlug":"adp-2026-12-30","releaseDate":"2026-12-30","ourCall":"+76K","lean":"no consensus","ci68":[36,116],"ci95":[-4,156]}
 {"publishedAt":"2026-12-29T00:07:14.708524+00:00","eventSlug":"jolts-2027-01-05","releaseDate":"2027-01-05","ourCall":"7.48M","lean":"no consensus","ci68":[7.23,7.73],"ci95":[6.98,7.98]}
 {"publishedAt":"2026-12-29T00:15:33.055964+00:00","eventSlug":"cclaims-2026-12-31","releaseDate":"2026-12-31","ourCall":"1.67M","lean":"no consensus","ci68":[1.64,1.7],"ci95":[1.61,1.73]}
+{"publishedAt":"2026-12-29T02:02:15.920779+00:00","eventSlug":"boi-2027-01-05","releaseDate":"2027-01-05","ourCall":"3.25%","lean":"hold expected","ci68":[3.1,3.4],"ci95":[2.95,3.55],"modalOutcome":"hold"}
