@@ -1915,3 +1915,4 @@
 {"publishedAt":"2026-12-30T17:53:31.090222+00:00","eventSlug":"claims-2026-12-31","releaseDate":"2026-12-31","ourCall":"187K","lean":"in line with consensus","ci68":[178,195],"ci95":[170,203]}
 {"publishedAt":"2026-12-30T17:55:05.943284+00:00","eventSlug":"adp-2026-12-30","releaseDate":"2026-12-30","ourCall":"+76K","lean":"no consensus","ci68":[36,116],"ci95":[-4,156]}
 {"publishedAt":"2026-12-30T20:51:13.852334+00:00","eventSlug":"claims-2026-12-31","releaseDate":"2026-12-31","ourCall":"187K","lean":"in line with consensus","ci68":[178,195],"ci95":[170,203]}
+{"publishedAt":"2026-12-30T20:56:11.007200+00:00","eventSlug":"adp-2026-12-30","releaseDate":"2026-12-30","ourCall":"+76K","lean":"no consensus","ci68":[36,116],"ci95":[-4,156]}
