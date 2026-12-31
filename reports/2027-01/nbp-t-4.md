@@ -1,6 +1,6 @@
 # NBP Policy Rate prediction - target 2027-01-04 (T-4)
 
-**Published:** 2026-12-31T08:11:45.703665+00:00
+**Published:** 2026-12-31T23:48:48.225519+00:00
 
 ## Our call
 
