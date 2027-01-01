@@ -1925,3 +1925,4 @@
 {"publishedAt":"2027-01-01T21:37:50.816968+00:00","eventSlug":"jolts-2027-01-05","releaseDate":"2027-01-05","ourCall":"7.48M","lean":"no consensus","ci68":[7.23,7.73],"ci95":[6.98,7.98]}
 {"publishedAt":"2027-01-01T21:40:31.499202+00:00","eventSlug":"trade-2027-01-08","releaseDate":"2027-01-08","ourCall":"-$110.0B","lean":"no consensus","ci68":[-114.0,-106.0],"ci95":[-118.0,-102.0]}
 {"publishedAt":"2027-01-01T22:39:06.168539+00:00","eventSlug":"credit-2027-01-08","releaseDate":"2027-01-08","ourCall":"+$13.2B","lean":"no consensus","ci68":[5.2,21.2],"ci95":[-2.8,29.2]}
+{"publishedAt":"2027-01-01T23:57:26.551339+00:00","eventSlug":"nbp-2027-01-04","releaseDate":"2027-01-04","ourCall":"3.62%","lean":"hold expected","ci68":[3.47,3.77],"ci95":[3.32,3.92],"modalOutcome":"hold"}
